@@ -1,0 +1,48 @@
+# ── Canada Immigration repo: publish the TOOLING, never the PII ──
+# This repo is meant to be shareable as a Claude Code portfolio piece.
+# The agents, skills, and CASE-STUDY.md are safe to publish.
+# Everything below contains real personal data and must stay local.
+
+# Personal / identity documents
+identity/
+sponsor-documents/
+sponsor-forms/
+relationship/
+Uploaded to Portal/
+need organizing/
+needs review/
+uploads-ready/
+
+# All scanned / filled documents
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.xlsx
+*.docx
+desktop.ini
+
+# Real answer data, form snapshots, and trackers (contain PII)
+*-application-data.md
+*-answers.md
+*-form-snapshot-*.md
+*-continuation-sheet.html
+imm*-status.md
+imm*-progress.md
+evidence-tracker.md
+partner-todo*.md
+progress.md
+CONTEXT.md
+obsidian-storage-plan.md
+
+# Local Claude settings
+.claude/settings.local.json
+
+# ── Explicitly KEEP (the publishable demonstration) ──
+!.gitignore
+!.claude/agents/
+!.claude/agents/**
+!.claude/skills/
+!.claude/skills/**
+!CASE-STUDY.md
+!README.md
